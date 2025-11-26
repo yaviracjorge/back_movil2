@@ -24,9 +24,9 @@ public class Place {
     String city;
     String typePlace;
 
-    @Column(columnDefinition = "TEXT")
     String picture;
-    String schedules;
+    Double latud;
+    Double lngtud;
     String price;
 
 }

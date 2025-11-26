@@ -2,7 +2,6 @@
 
     import com.proyecto.back_movil2.repositories.UserRepository;
     import lombok.RequiredArgsConstructor;
-    import org.hibernate.service.UnknownServiceException;
     import org.springframework.beans.factory.annotation.Autowired;
     import org.springframework.context.annotation.Bean;
     import org.springframework.context.annotation.Configuration;
